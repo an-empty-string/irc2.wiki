@@ -24,3 +24,6 @@ Channels are groups of users. They have a topic (along with data about who set i
 
 ## Channel manager
 Keep track of channels, lookup by name, discard when no longer needed, broadcast to entire channel
+
+# Events
+How to handle them? How about handler functions that take a server/client/message, then do some operation on the server state (thus avoiding any global state)? Can use message pattern matching like the irc2 client does to make this a little easier.
